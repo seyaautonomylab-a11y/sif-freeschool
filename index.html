@@ -190,6 +190,11 @@
       transition: var(--transition);
     }
     .navbar__cta:hover { background: #d96810; }
+    .navbar__actions { display: flex; align-items: center; gap: 8px; }
+    .navbar__line { font-size: 13px; font-weight: 700; padding: 9px 18px; background: #06C755; color: #fff; border-radius: 99px; transition: var(--transition); }
+    .navbar__line:hover { background: #05a948; }
+    .sticky-bar__line { font-size: 13px; font-weight: 700; padding: 10px 16px; background: #06C755; color: #fff; border-radius: 99px; white-space: nowrap; flex-shrink: 0; }
+    @media (max-width: 480px) { .navbar__line { padding: 8px 12px; font-size: 12px; } .sticky-bar__text { display: none; } }
 
     /* ===========================
        HERO
@@ -1340,7 +1345,10 @@
       <a href="#food-ribbon">フードリボン</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a href="#cta" class="navbar__cta">体験を申し込む</a>
+    <div class="navbar__actions">
+      <a href="https://lin.ee/YDgwsY6t" class="navbar__line" target="_blank" rel="noopener noreferrer">LINE</a>
+      <a href="#cta" class="navbar__cta">参加を申し込む</a>
+    </div>
   </div>
 </header>
 
@@ -1360,7 +1368,7 @@
       世代を超えて遊びながら<br class="br-sp">磨く場所です。
     </p>
     <div class="hero__actions">
-      <a href="#cta" class="btn btn-primary">体験を申し込む →</a>
+      <a href="#cta" class="btn btn-primary">参加を申し込む →</a>
       <a href="#about" class="btn btn-outline">詳しく見る</a>
       <a href="https://lin.ee/YDgwsY6t" class="btn btn-line" target="_blank" rel="noopener noreferrer">LINEで質問する</a>
     </div>
@@ -1396,7 +1404,7 @@
 <!-- ===== TRUST BAR ===== -->
 <div class="trust-bar">
   <div class="trust-bar__inner">
-    <span>✅ 体験受付中</span>
+    <span>✅ 参加申し込み受付中</span>
     <span>📅 毎週火曜 17:00〜</span>
     <span>🎗️ 参加費 1家族300円（フードリボンに）</span>
   </div>
@@ -2045,7 +2053,7 @@
     </div>
 
     <div class="text-center reveal" style="margin-top:40px;">
-      <a href="#cta" class="btn btn-primary">体験を申し込む →</a>
+      <a href="#cta" class="btn btn-primary">参加を申し込む →</a>
     </div>
     </div><!-- /.sec-panel currPanel -->
   </div>
@@ -2211,7 +2219,7 @@
           <span class="faq-q__icon">+</span>
         </div>
         <div class="faq-a">
-          <div class="faq-a__text">参加費は1回につき1家族300円です（体験参加も同じです）。参加した回の分だけお支払いいただく形で、月謝や入会金はありません。いただいた参加費はフードリボンにあて、地域の子どもたちの食事支援につなげます。</div>
+          <div class="faq-a__text">参加費は1回につき1家族300円です（初回も同じです）。参加した回の分だけお支払いいただく形で、月謝や入会金はありません。いただいた参加費はフードリボンにあて、地域の子どもたちの食事支援につなげます。</div>
         </div>
       </div>
       <div class="faq-item">
@@ -2237,11 +2245,11 @@
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">
           <span class="faq-q__label">Q</span>
-          <span class="faq-q__text">体験後も続けて参加しなければなりませんか？</span>
+          <span class="faq-q__text">一度参加したら、続けて参加しなければなりませんか？</span>
           <span class="faq-q__icon">+</span>
         </div>
         <div class="faq-a">
-          <div class="faq-a__text">いいえ。体験後に、ご家庭でゆっくりご判断いただけます。その後も参加したい回だけ1家族300円でご参加いただけ、継続の強制は一切ありません。</div>
+          <div class="faq-a__text">いいえ。初回参加のあと、ご家庭でゆっくりご判断いただけます。その後も参加したい回だけ1家族300円でご参加いただけ、継続の強制は一切ありません。</div>
         </div>
       </div>
     </div>
@@ -2259,11 +2267,11 @@
 <section class="cta-section" id="cta">
   <div class="container">
     <div class="text-center reveal">
-      <div class="section-label" style="">CTA — 体験</div>
-      <h2 class="section-title section-title--white">まずは気軽に、<br>体験してみてください</h2>
+      <div class="section-label" style="">CTA — 参加申し込み</div>
+      <h2 class="section-title section-title--white">まずは気軽に、<br>参加してみてください</h2>
       <div class="divider"></div>
       <p class="section-lead section-lead--white">
-        体験は毎週受け付けています。<br class="br-sp">90分のセッションで、<br>お子さんの可能性が広がる瞬間を<br class="br-sp">一緒に体感しましょう。
+        参加申し込みは毎週受け付けています。<br class="br-sp">90分のセッションで、<br>お子さんの可能性が広がる瞬間を<br class="br-sp">一緒に体感しましょう。
       </p>
       <div class="scarcity reveal">⚠️ 現在受付中・お早めに</div>
     </div>
@@ -2285,7 +2293,7 @@
           <div class="flow-info-card__label">料金について</div>
           <div style="display:flex;flex-direction:column;gap:10px;font-family:'Noto Sans JP',sans-serif;font-size:13px;line-height:1.7;color:rgba(255,255,255,.8);">
             <div style="background:rgba(244,123,32,.15);border:1px solid rgba(244,123,32,.4);border-radius:8px;padding:10px 14px;">
-              <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--orange);margin-bottom:4px;">参加費（体験も同じ）</div>
+              <div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--orange);margin-bottom:4px;">参加費（初回も同じ）</div>
               <div style="font-size:15px;font-weight:700;color:#fff;">1家族300円</div>
               <div style="font-size:12px;color:rgba(255,255,255,.6);margin-top:2px;">参加した回の分だけ・月謝なし</div>
             </div>
@@ -2313,16 +2321,16 @@
             </div>
             <div style="display:flex;gap:8px;align-items:baseline;">
               <span style="color:var(--orange);font-weight:700;flex-shrink:0;">③</span>
-              <span>体験日・詳細のご案内</span>
+              <span>参加日・詳細のご案内</span>
             </div>
             <div style="display:flex;gap:8px;align-items:baseline;">
               <span style="color:var(--orange);font-weight:700;flex-shrink:0;">④</span>
-              <span>当日、SIFクラブハウス（森川ビル2階）へ</span>
+              <span>当日、カフェ カルム（Cafe CALME）へ<span style="color:rgba(255,255,255,.5);font-size:11px;">（カフェの営業終了後に開催）</span></span>
             </div>
             <div style="margin-left:20px;font-size:11px;color:rgba(255,255,255,.45);line-height:1.7;">
-              神奈川県横浜市瀬谷区瀬谷4丁目7-10<br>
+              神奈川県横浜市瀬谷区瀬谷5-15-6<br>
               相鉄線・瀬谷駅 徒歩3分<br>
-              <a href="https://maps.google.com/?q=神奈川県横浜市瀬谷区瀬谷4丁目7-10+森川ビル" target="_blank" rel="noopener" style="color:var(--orange);font-weight:700;">Google マップで見る →</a>
+              <a href="https://maps.google.com/?q=神奈川県横浜市瀬谷区瀬谷5-15-6+カフェカルム" target="_blank" rel="noopener" style="color:var(--orange);font-weight:700;">Google マップで見る →</a>
             </div>
           </div>
         </div>
@@ -2363,15 +2371,15 @@
           <div class="form-error" id="err-email">メールアドレスを入力してください</div>
         </div>
         <div class="form-field">
-          <label class="form-label" for="v2-date">希望体験日（第1・第2希望）<span class="form-req">*</span></label>
-          <input class="form-input" id="v2-date" name="希望体験日" type="text" placeholder="例：4月5日・4月12日" required>
-          <div class="form-error" id="err-date">希望体験日を入力してください</div>
+          <label class="form-label" for="v2-date">希望参加日（第1・第2希望）<span class="form-req">*</span></label>
+          <input class="form-input" id="v2-date" name="希望参加日" type="text" placeholder="例：4月5日・4月12日" required>
+          <div class="form-error" id="err-date">希望参加日を入力してください</div>
         </div>
         <div class="form-field">
           <label class="form-label" for="v2-note">その他・質問など（任意）</label>
           <textarea class="form-input" id="v2-note" name="その他・質問" placeholder="ご質問・ご要望などあればご記入ください"></textarea>
         </div>
-        <button class="form-submit" type="submit">体験を申し込む →</button>
+        <button class="form-submit" type="submit">参加を申し込む →</button>
       </form>
       <div class="form-note">※ 3営業日以内にご連絡します。参加費は1家族300円（フードリボンにあてます）。</div>
       <div class="line-box">
@@ -2393,8 +2401,9 @@
 
 <!-- ===== STICKY BAR ===== -->
 <div class="sticky-bar" id="stickyBar">
-  <span class="sticky-bar__text">毎週火曜 17:00〜 ／ <strong style="color:#fff;">1家族300円</strong>で体験できます</span>
-  <a href="#cta" class="btn btn-primary" style="font-size:13px;padding:10px 22px;">体験を申し込む →</a>
+  <span class="sticky-bar__text">毎週火曜 17:00〜 ／ <strong style="color:#fff;">1家族300円</strong>で参加できます</span>
+  <a href="https://lin.ee/YDgwsY6t" class="sticky-bar__line" target="_blank" rel="noopener noreferrer">💬 LINE</a>
+  <a href="#cta" class="btn btn-primary" style="font-size:13px;padding:10px 22px;">参加を申し込む →</a>
   <button class="sticky-bar__close" id="stickyClose" onclick="document.getElementById('stickyBar').style.display='none'">×</button>
 </div>
 
@@ -2551,12 +2560,12 @@
     var note  = document.getElementById('v2-note').value.trim();
 
     var message = [
-      '【SIFフリースクール 体験申し込み】',
+      '【SIFフリースクール 参加申し込み】',
       '━━━━━━━━━━━━━━━━━━━━━━━━',
       'お子さんのお名前（フリガナ）：' + name,
       '学年・年齢：' + grade,
       '保護者メールアドレス：' + email,
-      '希望体験日：' + date,
+      '希望参加日：' + date,
       'その他・質問：' + (note || 'なし'),
       '━━━━━━━━━━━━━━━━━━━━━━━━',
       '3営業日以内に保護者様へご連絡ください。',
@@ -2564,7 +2573,7 @@
 
     var payload = new FormData();
     payload.append('access_key', '86e0b2ec-35ed-4a13-9cd9-7188d149d6b0');
-    payload.append('subject', '【SIFフリースクール】体験申し込みが届きました（' + name + ' さん）');
+    payload.append('subject', '【SIFフリースクール】参加申し込みが届きました（' + name + ' さん）');
     payload.append('from_name', 'SIFフリースクール 申し込みフォーム');
     payload.append('replyto', email);
     payload.append('message', message);
